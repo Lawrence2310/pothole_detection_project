@@ -1,0 +1,17 @@
+model:
+  name: pothole_detector
+  backbone: mobilenet_v2
+  input_size: [320, 320, 3]
+  num_classes: 1
+  learning_rate: 0.001
+  batch_size: 8
+  epochs: 20
+
+data:
+  train_path: data/processed/train
+  val_path: data/processed/val
+  annotations_path: data/annotations
+
+logging:
+  model_dir: models/checkpoints
+  output_csv: output/detections.csv
